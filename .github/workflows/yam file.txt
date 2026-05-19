@@ -1,0 +1,8 @@
+yam file 
+pull using cmd and psuh using cmd or powershell
+
+
+documentation 
+GitHub for me 
+
+
